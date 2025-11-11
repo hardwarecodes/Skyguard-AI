@@ -1,0 +1,11 @@
+# SkyGuard AI - Ground Station Requirements
+# Install: pip install -r requirements.txt
+
+Flask==2.3.2
+flask-socketio==5.3.4
+opencv-python==4.8.0.74
+ultralytics==8.0.147
+numpy==1.24.3
+python-engineio==4.5.1
+python-socketio==5.9.0
+Werkzeug==2.3.6
